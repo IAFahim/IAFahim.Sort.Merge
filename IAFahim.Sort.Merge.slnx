@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.Sort.Merge.Bench/IAFahim.Sort.Merge.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Sort.Merge/IAFahim.Sort.Merge.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.Sort.Merge.Tests/IAFahim.Sort.Merge.Tests.csproj" />
+  </Folder>
+</Solution>
